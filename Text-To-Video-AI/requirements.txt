@@ -1,0 +1,15 @@
+aiohttp
+edge-tts
+google-generativeai
+groq
+moviepy==1.0.3
+openai
+python-dotenv
+requests
+numpy
+fastapi
+uvicorn
+pydantic
+transformers
+diffusers
+torch

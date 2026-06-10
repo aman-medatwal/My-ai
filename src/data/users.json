@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Aman medatwal",
+    "email": "aman.medatwal@gmail.com",
+    "googleId": "google-10934820394820",
+    "isGoogleUser": true,
+    "createdAt": 1779108112845
+  },
+  {
+    "name": "Aman Medatwal",
+    "email": "aman.medatwal@jigrotech.com",
+    "googleId": "google-mock-1779109403364",
+    "isGoogleUser": true,
+    "createdAt": 1779109403534
+  },
+  {
+    "name": "test",
+    "email": "test@gmail.com",
+    "password": "123456",
+    "createdAt": 1779126255339
+  },
+  {
+    "name": "Example",
+    "email": "example@gmail.com",
+    "password": "1234567",
+    "createdAt": 1779126482695
+  },
+  {
+    "name": "Goo Deo",
+    "email": "goo@gmail.com",
+    "password": "123456",
+    "createdAt": 1779169612301
+  },
+  {
+    "name": "Aman",
+    "email": "aman@gmail.com",
+    "password": "123456",
+    "createdAt": 1779209729544
+  },
+  {
+    "name": "Test User",
+    "email": "testuser@example.com",
+    "password": "testpassword",
+    "createdAt": 1779210510851
+  }
+]
